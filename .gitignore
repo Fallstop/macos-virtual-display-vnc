@@ -1,0 +1,8 @@
+# Build artifacts
+.build/
+VirtualVNC.app/
+third_party/macVNC/build/
+*.o
+
+# macOS
+.DS_Store
